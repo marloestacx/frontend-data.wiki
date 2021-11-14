@@ -1,5 +1,3 @@
-Maandag
-SVG
 Dinsdag
 3D barchart vanuit API
 ```js
