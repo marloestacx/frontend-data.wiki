@@ -17,3 +17,13 @@ Vandaag zijn we begonnen met frontend data. Ik ben begonnen met het maken van ee
     <circle cx="50" cy="50" r="40" stroke="pink" stroke-width="3" fill="violet" />
   </svg>
 ```
+
+##Samenvatting
+
+###Wat heb ik vandaag gedaan?
+
+Geleerd hoe SVG's werken
+
+###Wat ga ik morgen doen?
+
+Beginnen met D3
