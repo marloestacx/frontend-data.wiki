@@ -1,5 +1,6 @@
 Dinsdag
-3D barchart vanuit API
+Vandaag zijn we begonnen met D3. Eerst heb ik een tutorial gevolgd over hoe je een barchart moet maken. Hierna heb ik mijn eigen data hierin geladen vanuit de API.
+
 ```js
 const margin = {top: 40, bottom: 10, left: 220, right: 10};
 const width = 1200 - margin.left - margin.right;
@@ -97,3 +98,13 @@ d3.select('#filter-us-only').on('change', function() {
 });
 
 ```
+
+## Samenvatting
+
+### Wat heb ik vandaag gedaan?
+
+Een barchart gemaakt met D3
+
+### Wat ga ik morgen doen?
+
+Mijn eigen data ophalen
