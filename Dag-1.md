@@ -18,12 +18,12 @@ Vandaag zijn we begonnen met frontend data. Ik ben begonnen met het maken van ee
   </svg>
 ```
 
-##Samenvatting
+## Samenvatting
 
-###Wat heb ik vandaag gedaan?
+### Wat heb ik vandaag gedaan?
 
 Geleerd hoe SVG's werken
 
-###Wat ga ik morgen doen?
+### Wat ga ik morgen doen?
 
 Beginnen met D3
