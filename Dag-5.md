@@ -1,3 +1,5 @@
+Vandaag ben ik verder gegaan met de circkel packer. Het is me nu gelukt om de rondjes te genereren met de data vanuit de API. Hierbij geef ik nu de naam van het nummer mee en het album waarbij deze hoort.
+
 ```js
 let data;
 let songData = [];
@@ -90,3 +92,13 @@ simulation
 
 getData();
 ```
+
+## Samenvatting
+
+### Wat heb ik vandaag gedaan?
+
+Data vanuit de API gebruikt voor de cirkel packer.
+
+### Wat ga ik volgende week doen?
+
+Met kleur aangeven bij welk album welk rondje hoort.
