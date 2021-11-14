@@ -1,3 +1,5 @@
+Vandaag ben ik begonnen met het maken van een circkel packing. Deze grafiek wil ik gebruiken om mijn data te laten zien. Ik begon met eentje die veelte ingewikkeld was en maar half werkte. Uiteindelijk heb ik er eentje gebruikt die wat simpeler is maar ik wel begrijp. 
+
 ```js
 let data;
 let songData = [];
@@ -101,3 +103,13 @@ simulation
     });
 }
 ```
+
+## Samenvatting
+
+### Wat heb ik vandaag gedaan?
+
+Begonnen aan de circkel packing
+
+### Wat ga ik morgen doen?
+
+Mijn data gebruiken om de rondjes te genereren.
