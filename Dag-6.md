@@ -1,3 +1,5 @@
+Hover naam
+
 ```js
 let data;
 let songData = [];
@@ -158,21 +160,6 @@ simulation
     });
 }
 
-//filter
-d3.select('#filter-us-only').on('change', function() {
-  // This will be triggered when the user selects or unselects the checkbox
-  const checked = d3.select(this).property('checked');
-  if (checked === true) {
-    // Checkbox was just checked
-    // Keep only data element whose country is US
-    // console.log(songData)
-    const filtered_data = songData.filter((d) => d.artist === 'Taylor Swift');
-    circlePack(filtered_data);  // Update the chart with the filtered data
-  } else {
-    // Checkbox was just unchecked
-    circlePack(songData);  // Update the chart with all the data we have
-  }
-});  
 
 getData();
 ```
