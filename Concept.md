@@ -1,1 +1,1 @@
-concept
+Mijn concept is om een Circle Packing te maken met daarin liedjes van Taylor Swift. Deze liedjes zijn met een kleur eengegeven bij welk album ze horen en hoe grote de liedjes zijn hoe populairder ze zijn. 
