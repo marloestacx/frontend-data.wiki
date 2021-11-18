@@ -1,7 +1,7 @@
 Vandaag heb ik de filter functie werken gekregen, het ging fout doordat er geen key in de array zat waardoor d3 niet wist welke cirkel er geüpdate moest worden. Dit kon heel simpel door hem te definiëren bij het aanmaken van de cirkel 
 
 ```js
-    .attr("r", function(d){ return sqrtScale(d.views)})
+    const circle = g.selectAll('circle').data(songData, function(d) { return d.name; });
 ```
 
 Daarna heb ik een legenda toegevoegd, het mooiste was geweest als ik deze had gemaakt met de data uit de array maar helaas was daar geen tijd voor, hierdoor heb ik nu de data er handmatig ingezet.
