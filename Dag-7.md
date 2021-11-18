@@ -25,5 +25,4 @@ Bezig geweest met de filter functie
 
 ### Wat ga ik morgen doen?
 
-Verder met de filter functie
-</br> Een legenda toevoegen
+Verder met de filter functie en een legenda toevoegen
