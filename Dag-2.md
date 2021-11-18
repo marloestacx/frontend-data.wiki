@@ -1,5 +1,5 @@
 Dinsdag
-Vandaag zijn we begonnen met D3. Eerst heb ik een tutorial gevolgd over hoe je een barchart moet maken. Hierna heb ik mijn eigen data hierin geladen vanuit de API.
+Vandaag zijn we begonnen met D3. Eerst heb ik een tutorial gevolgd over hoe je een barchart moet maken. Hierna heb ik mijn eigen data hierin geladen vanuit de API. Dit ging eigenlijk allemaal erg vlot en het was goed te begrijpen hoe het werkt.
 
 ```js
 const margin = {top: 40, bottom: 10, left: 220, right: 10};
