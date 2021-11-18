@@ -1,59 +1,6 @@
 Vandaag ben ik begonnen met het maken van een circkel packing. Deze grafiek wil ik gebruiken om mijn data te laten zien. Ik begon met eentje die veelte ingewikkeld was en maar half werkte. Uiteindelijk heb ik er eentje gebruikt die wat simpeler is maar ik wel begrijp. 
 
 ```js
-let data;
-let songData = [];
-let newData = [];
-
-function getData(){
-d3.json("https://genius.p.rapidapi.com/artists/1177/songs?sort=popularity", {
-	"method": "GET",
-	"headers": {
-		"x-rapidapi-host": "genius.p.rapidapi.com",
-		"x-rapidapi-key": "0825494c1bmsh1828917831cd0c7p18e3e7jsn3a9c6a86182c"
-	}
-}).then((json) => {
-
-  data = json.response.songs;
-	getAlbums(data);
-})};
-
-
-function getAlbums(data){
-
-	data.forEach(result => {
-		//get albums from api with url
-		d3.json("https://genius.p.rapidapi.com/" + result.api_path, {
-			"method": "GET",
-			"headers": {
-				"x-rapidapi-host": "genius.p.rapidapi.com",
-				"x-rapidapi-key": "0825494c1bmsh1828917831cd0c7p18e3e7jsn3a9c6a86182c"
-			}
-		}).then((json) => {
-		
-
-		//   songData = json.response;
-        // console.log(json.response.song.values
-
-          songData.push(json.response.song.title);
-        //   const obj = Object.fromEntries("name" + songData);
-        // const obj = Object.fromEntries(songData);
-
-
-        const obj = Object.fromEntries(
-            Object.entries(songData)
-            .map(([ key, val ]) => [ "Name", val])
-          );
-          newData.push(obj);
-		});
-	})
-    // console.log(songData);
-    circlePack(newData);
-    console.log(newData)
-}
-
-getData();
-
 
 function circlePack(newData)
 {
