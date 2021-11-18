@@ -53,12 +53,21 @@ Daarna heb ik een hover effect toegevoegd zodat je kan zien welke cirkel welk nu
 
 ```
 
+Toch kreeg ik nog vaak een error met het ophalen van de data, hierdoor heb ik ervoor gekozen om een count te gebruken om te zien of hij bij het laatste element in de array is. array.at werd bovendien ook helemaal niet ondersteund op Safari dus daar deed deze het al helemaal niet.
+
+```js
+if(count == array.length - 1){
+            circlePack(songData);
+          }
+          count++
+
+```
+
 ## Samenvatting
 
 ### Wat heb ik vandaag gedaan?
 
-Kleur toegevoegd 
-Hover effect toegevoegd
+Kleur toegevoegd, hover effect toegevoeg en data ophalen aangepast
 
 ### Wat ga ik morgen doen?
 
