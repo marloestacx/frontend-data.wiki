@@ -1,4 +1,4 @@
-Vandaag ben ik bezig geweest met de filter functie, deze werkt bijna alleen als je filtert word deze niet goed geüpdate.
+Vandaag ben ik bezig geweest met de filter functie, deze werkt bijna alleen als je filtert word deze niet goed geüpdate. Hij haalt nu de laatste 9 cirkels weg en zet de verkeerde titel bij de verkeerde cirkel 
 
 ```js
 //filter
